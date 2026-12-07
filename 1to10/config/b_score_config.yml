@@ -13,7 +13,7 @@ schemas:
   schema2: worktable_data_analysis
   schema3: dap_ds_poweruser_playground
 
-tab: c_scorev2_891
+tab: c_scorev2_110
 ver: v1_1
 
 obdate: '2026-11-29'   # Observation date - update for each scoring run
