@@ -17,4 +17,4 @@ tab: c_scorev2_110
 ver: v1_1
 
 obdate: '2026-11-29'   # Observation date - update for each scoring run
-sdate: '2023-01-01'    # Start date for training window
+sdate: '2025-12-01'    # Start date for training window
